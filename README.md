@@ -40,6 +40,7 @@ For my leetcode questions
 | [0162-find-peak-element](https://github.com/Naveen-Sharma92/Leetcode/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Naveen-Sharma92/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/Naveen-Sharma92/Leetcode/tree/master/0169-majority-element) |
+| [0189-rotate-array](https://github.com/Naveen-Sharma92/Leetcode/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/Naveen-Sharma92/Leetcode/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/Naveen-Sharma92/Leetcode/tree/master/0200-number-of-islands) |
 | [0204-count-primes](https://github.com/Naveen-Sharma92/Leetcode/tree/master/0204-count-primes) |
@@ -111,6 +112,7 @@ For my leetcode questions
 | [0142-linked-list-cycle-ii](https://github.com/Naveen-Sharma92/Leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Naveen-Sharma92/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Naveen-Sharma92/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0189-rotate-array](https://github.com/Naveen-Sharma92/Leetcode/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/Naveen-Sharma92/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/Looplover11/Leetcode/tree/master/0283-move-zeroes) |
 | [0295-find-median-from-data-stream](https://github.com/Naveen-Sharma92/Leetcode/tree/master/0295-find-median-from-data-stream) |
@@ -166,6 +168,7 @@ For my leetcode questions
 | [0062-unique-paths](https://github.com/Naveen-Sharma92/Leetcode/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/Naveen-Sharma92/Leetcode/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/Naveen-Sharma92/Leetcode/tree/master/0070-climbing-stairs) |
+| [0189-rotate-array](https://github.com/Naveen-Sharma92/Leetcode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Naveen-Sharma92/Leetcode/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/Looplover11/Leetcode/tree/master/0268-missing-number) |
 | [0797-rabbits-in-forest](https://github.com/Naveen-Sharma92/Leetcode/tree/master/0797-rabbits-in-forest) |
